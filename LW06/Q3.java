@@ -1,4 +1,4 @@
-package Q1;
+package LW06;
 
 import java.util.ArrayList;
 import java.util.Scanner;

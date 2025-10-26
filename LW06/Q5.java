@@ -1,4 +1,4 @@
-package Q1;
+package LW06;
 
 import java.text.DecimalFormat;
 import java.util.ArrayList;

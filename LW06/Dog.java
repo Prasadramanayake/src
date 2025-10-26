@@ -1,4 +1,4 @@
-package Q1;
+package LW06;
 
 public class Dog extends Pet{
     public String speak(){
